@@ -1,0 +1,6 @@
+codigo= input("ingrese el codigo identificador: ")
+codigo = codigo.strip()
+codigo = codigo.replace("_", "")
+codigo = codigo.upper()
+print(codigo)
+print(len(codigo))

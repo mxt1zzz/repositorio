@@ -1,0 +1,17 @@
+mis_notas=[]
+
+mis_notas.append(7.0)
+mis_notas.append(6.0)
+mis_notas.append(6.2)
+mis_notas.append(4.5)
+mis_notas.append(5.3)
+promedio=sum(mis_notas)/len(mis_notas)
+print(f"cantidad de notas{len(mis_notas)}")
+print(f"nota 1: {mis_notas[0]}")
+print(f"nota 2: {mis_notas[1]}")
+print(f"nota 3: {mis_notas[2]}")
+print(f"nota 4: {mis_notas[3]}")
+print(f"nota 5: {mis_notas[4]}")
+print(f"nota maxima: {max(mis_notas)}")
+print(f"nota minima: {min(mis_notas)}")
+print(f"el promedio es : {promedio}")
